@@ -268,3 +268,7 @@ Invalid phone caught: Invalid phone number
 Ama Mensah (024****567): GHS 5500.00
 Kofi Asante (055****543): GHS 500.00
 ```
+
+## GitHub Repository
+
+https://github.com/Basky0541/dcit201-assignment1-java-22484674
